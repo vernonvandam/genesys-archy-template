@@ -1,0 +1,69 @@
+# =====================================================================
+# Archy project .gitignore
+# Goal: only the tooling (README, scripts, templates) goes to git.
+# No credentials and no customer data.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Credentials and secrets
+# ---------------------------------------------------------------------
+# Archy options files hold the OAuth client ID and secret.
+# Only the template is allowed.
+config/*.yaml
+config/*.yml
+!config/options.template.yaml
+
+# Any other options or secrets file, wherever it is
+*options*.yaml
+*options*.yml
+!**/options.template.yaml
+*.env
+.env*
+*secret*
+*credential*
+*.pem
+*.key
+*.pfx
+*.p12
+archy_config*
+
+# ---------------------------------------------------------------------
+# Customer data
+# ---------------------------------------------------------------------
+# Raw exports of the customer's flows (also holds export-failures.csv)
+exports/
+
+# Working copies of customer flows. Keep the empty folder only.
+flows/*
+!flows/.keep
+
+# Any exported flow or data file outside those folders
+*.yaml
+*.yml
+!config/options.template.yaml
+*.csv
+*.json
+*.xlsx
+*.zip
+
+# ---------------------------------------------------------------------
+# Archy working files and logs
+# Debug logs contain the OAuth client secret in plain text.
+# ---------------------------------------------------------------------
+archy-home/
+debug/
+*.log
+archy-debug-*.txt
+
+# ---------------------------------------------------------------------
+# OS and editor clutter
+# ---------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.tmp
+~$*
+
+# Sample flow list (must come after the *.csv rule above)
+!config/flows.template.csv

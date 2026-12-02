@@ -1,0 +1,7 @@
+homeDir: "C:\\gcti\\Archy-Clients\\<client_folder>\\archy-home"
+location: mypurecloud.com.au
+clientId: YOUR_CLIENT_ID
+clientSecret: YOUR_CLIENT_SECRET
+
+substitutions:
+    queueName: PPE Support

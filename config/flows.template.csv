@@ -1,0 +1,6 @@
+Name,Type
+"Main_Call_Flow",inboundcall
+"Main_In-Queue_Flow",inqueuecall
+"Staffed_Agents_Check",commonmodule
+"Message_Inbound_Flow",inboundshortmessage
+"# Rows starting with # are skipped",inboundcall
